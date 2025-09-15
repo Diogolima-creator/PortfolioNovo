@@ -5,7 +5,7 @@ import {
   User
 } from '@phosphor-icons/react'
 import { motion } from 'framer-motion'
-import { FormEvent, useState } from 'react'
+import { type FormEvent, useState } from 'react'
 
 export const Contact = () => {
   const [isSubmitting, setIsSubmitting] = useState(false)
